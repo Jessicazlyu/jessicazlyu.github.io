@@ -63,4 +63,4 @@ Distortions in the retail electricity market bring challenges to set prices equa
 </details>
 
 
-Storm Recovery and Grid Resiliency (with Niaoniao You)
+Grid Infrastructure and Retail Rates: What Can We Learn from Electric Utilities' Storm Recovery? (data collection stage)
