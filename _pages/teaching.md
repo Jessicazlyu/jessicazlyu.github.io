@@ -5,6 +5,7 @@ author_profile: false
 ---
 
 ### Teaching Assistant (University of California, Davis) 
+Teaching evaluation 4.2 (econ department mean = 3.9) 
 
 *Undergraduate Courses:*
 
@@ -17,6 +18,8 @@ Transportation and Urban Economics [ECN145] (Erich Muehlegger). Fall 2025.
 World Economic History [ECN111B] (Christopher Meissner). Winter 2025, Winter 2026. 
 
 U.S. Economic History [ECN110B] (Christopher Meissner, Spring 2024; Santiago Perez, Winter 2023). 
+
+Economic Development in Weak States [ECN167] (Diana Moreira and Arman Rezaee). Fall 2026. 
 
 
 
